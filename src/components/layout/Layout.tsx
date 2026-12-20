@@ -22,7 +22,7 @@ const Layout: FC = () => {
             <header className="site-header">
                 <PillNav
                     items={navItems}
-                    activeHref={location.pathname}
+                    activeHref={`/${location.pathname.split('/')[1]}`}
                     baseColor={palette.accent}
                     pillColor={palette.surface}
                     hoveredPillTextColor={palette.accentContrast}
