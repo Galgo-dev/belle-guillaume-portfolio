@@ -4,9 +4,7 @@ export interface Project {
     context?: string;
     description: string;
     technologies: string[];
-    image?: string;
     repoUrl?: string;
-    demoUrl?: string;
 }
 
 export const webProjects: Project[] = [

@@ -1,6 +1,5 @@
 import React, {FC} from 'react';
 
-import '../../styles/Component.css';
 import OrbitImages from "../effects/OrbitImages";
 import {usePrefersReducedMotion} from "../../hooks/usePrefersReducedMotion";
 import {useTheme} from "../../themes/ThemeContext";

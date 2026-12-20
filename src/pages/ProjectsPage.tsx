@@ -1,6 +1,5 @@
 import React, {FC} from 'react';
 
-import '../styles/Component.css';
 import ProjectCard from "../components/common/ProjectCard";
 import {webProjects} from "../data/projects";
 

@@ -1,6 +1,5 @@
 import React, {Component, ErrorInfo, ReactNode} from 'react';
 
-import '../../styles/Component.css';
 
 interface ErrorBoundaryProps {
     children: ReactNode;

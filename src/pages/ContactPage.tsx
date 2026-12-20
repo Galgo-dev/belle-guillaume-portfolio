@@ -1,6 +1,5 @@
 import React, {FC} from "react";
 
-import '../styles/Component.css';
 import {contactInfo} from "../data/contact";
 import {socialLinks} from "../data/navigation";
 

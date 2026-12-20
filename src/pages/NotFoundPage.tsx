@@ -1,7 +1,6 @@
 import React, {FC} from 'react';
 import {Link} from "react-router-dom";
 
-import '../styles/Component.css';
 
 const NotFoundPage: FC = () => {
     return (

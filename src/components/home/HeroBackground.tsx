@@ -1,6 +1,5 @@
 import React, {FC} from 'react';
 
-import '../../styles/Component.css';
 import DarkVeil from "../effects/DarkVeil";
 import PixelScene from "../../pixelart/PixelScene";
 import {Season} from "../../themes/themes";

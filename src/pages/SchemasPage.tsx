@@ -1,7 +1,5 @@
 import React, {FC, useEffect, useState} from 'react';
 
-import '../styles/Component.css';
-import ImagePlaceholder from "../components/common/ImagePlaceholder";
 import {Schema, schemaGroups} from "../data/schemas";
 
 const SchemasPage: FC = () => {
@@ -29,9 +27,7 @@ const SchemasPage: FC = () => {
                         {group.schemas.map(schema => (
                             <div key={`${schema.type}-${schema.title}`} className="col-12 col-md-6 col-lg-4">
                                 <button className="portfolio-card schema-card h-100" onClick={() => setSelected(schema)}>
-                                    {schema.image
-                                        ? <img className="card-media schema-thumb" src={schema.image} alt={`Aperçu : ${schema.type}, ${schema.title}`} />
-                                        : <ImagePlaceholder alt={schema.title} label="Schéma à venir" />}
+                                    <img className="card-media schema-thumb" src={schema.image} alt={`Aperçu : ${schema.type}, ${schema.title}`} />
                                     <div className="p-3 text-start">
                                         <ul className="tech-list mb-2"><li>{schema.type}</li></ul>
                                         <h3 className="portfolio-card__title">{schema.title}</h3>
@@ -47,12 +43,9 @@ const SchemasPage: FC = () => {
             {selected && (
                 <div className="lightbox" role="dialog" aria-modal="true" aria-label={selected.title} onClick={() => setSelected(null)}>
                     <div className="lightbox__content">
-                        {selected.image
-                            ? <img className="lightbox__image" src={selected.image} alt={`${selected.type} : ${selected.title}`} />
-                            : <ImagePlaceholder alt={selected.title} label="Schéma à venir" />}
+                        <img className="lightbox__image" src={selected.image} alt={`${selected.type} : ${selected.title}`} />
                         <p className="mt-3 mb-2">{selected.type} — {selected.title}. Appuyez sur Échap ou cliquez pour fermer.</p>
-                        {selected.image && (
-                            <a
+                        <a
                                 className="card-link-btn"
                                 href={selected.image}
                                 target="_blank"
@@ -61,7 +54,6 @@ const SchemasPage: FC = () => {
                             >
                                 Ouvrir en taille réelle
                             </a>
-                        )}
                     </div>
                 </div>
             )}

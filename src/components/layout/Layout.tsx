@@ -1,7 +1,6 @@
 import React, {FC, Suspense} from 'react';
 import {Outlet, useLocation} from "react-router-dom";
 
-import '../../styles/Component.css';
 import PillNav from "../effects/PillNav";
 import Footer from "./Footer";
 import ErrorBoundary from "./ErrorBoundary";

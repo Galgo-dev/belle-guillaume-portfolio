@@ -1,6 +1,5 @@
 import React, {FC} from 'react';
 
-import '../styles/Component.css';
 import {game} from "../data/games";
 
 const GamesPage: FC = () => {

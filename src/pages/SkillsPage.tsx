@@ -1,6 +1,5 @@
 import React, {FC, useState} from 'react';
 
-import '../styles/Component.css';
 
 import FallingText from "../components/effects/FallingText";
 import HardSkills from "../components/skills/HardSkills";
@@ -14,7 +13,7 @@ const SkillsPage: FC = () => {
     return (
         <div className="page">
             <h1>Compétences</h1>
-            <div className="hard-skills-box my-4">
+            <div className="my-4">
                 <HardSkills />
             </div>
             <div className="soft-skills-box my-4 p-3">

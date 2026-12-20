@@ -16,7 +16,7 @@ export interface Schema {
     title: string;
     type: string;
     description: string;
-    image?: string;
+    image: string;
 }
 
 /** Les schémas sont regroupés par projet sur la page. */

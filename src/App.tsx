@@ -6,6 +6,7 @@ import 'bootstrap/dist/css/bootstrap-grid.min.css';
 import 'bootstrap/dist/css/bootstrap-utilities.min.css';
 // Après Bootstrap, pour que le fond du thème l'emporte sur le fond blanc par défaut de Bootstrap.
 import './styles/App.css';
+import './styles/Component.css';
 
 import Layout from "./components/layout/Layout";
 import {ThemeProvider} from "./themes/ThemeContext";

@@ -1,6 +1,5 @@
 import React, {FC, useState} from 'react';
 
-import '../../styles/Component.css';
 import {useTheme} from "../../themes/ThemeContext";
 import {ThemeChoice, themeOrder, themes} from "../../themes/themes";
 import {getSeasonForDate} from "../../themes/season";

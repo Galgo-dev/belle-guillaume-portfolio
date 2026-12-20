@@ -1,6 +1,5 @@
 import React, {FC, useEffect, useRef} from 'react';
 
-import '../../styles/Component.css';
 import {Season} from "../../themes/themes";
 import {useTheme} from "../../themes/ThemeContext";
 import {usePrefersReducedMotion} from "../../hooks/usePrefersReducedMotion";

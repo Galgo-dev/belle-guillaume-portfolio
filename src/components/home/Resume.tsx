@@ -1,5 +1,4 @@
 import React, {FC} from 'react';
-import '../../styles/Component.css';
 import MagicBento from "../effects/MagicBento";
 import {usePrefersReducedMotion} from "../../hooks/usePrefersReducedMotion";
 import {useTheme} from "../../themes/ThemeContext";

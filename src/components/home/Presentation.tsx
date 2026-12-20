@@ -1,5 +1,4 @@
 import React, {FC} from 'react';
-import '../../styles/Component.css';
 import PhotoCV from '../../assets/images/PhotoCV.webp';
 import HeroBackground from "./HeroBackground";
 import {useTheme} from "../../themes/ThemeContext";
