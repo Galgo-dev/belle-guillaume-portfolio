@@ -36,7 +36,6 @@ Le site change de style selon la saison (printemps, été, automne, hiver) et ga
     ├── data/            Contenu du site : projets, jeux, schémas, contact, menu
     ├── hooks/           Hooks React
     ├── pages/           Une page par route
-    ├── pixelart/        Scènes pixel art dessinées en code (utilisées si une saison n'a pas d'image)
     ├── styles/          Feuilles de style globales
     ├── themes/          Palettes des saisons et choix du style
     └── types/           Déclarations TypeScript

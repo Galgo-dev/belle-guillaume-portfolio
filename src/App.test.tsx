@@ -4,8 +4,7 @@ import App from './App';
 
 // jsdom ne fournit pas de contexte WebGL : on remplace l'effet de fond.
 vi.mock('./components/effects/DarkVeil', () => ({ default: () => null }));
-// Même chose pour les canvas des scènes pixel art et des particules.
-vi.mock('./pixelart/PixelScene', () => ({ default: () => null }));
+// Même chose pour le canvas des particules.
 vi.mock('./components/layout/SeasonParticles', () => ({ default: () => null }));
 
 afterEach(() => window.history.pushState({}, '', '/'));

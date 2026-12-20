@@ -1,19 +1,18 @@
-# Scènes de saison personnalisées
+# Images de fond des saisons
 
-Par défaut, le haut de la page d'accueil affiche une scène pixel art dessinée en code (`src/pixelart/`).
+Le haut de la page d'accueil affiche l'image de la saison en cours. Chaque fichier porte le nom de sa saison :
 
-Pour la remplacer par ta propre image, dépose ici un fichier nommé d'après la saison :
+| Saison    | Nom du fichier                            |
+|-----------|-------------------------------------------|
+| Printemps | `spring.png` (ou `.webp`, `.gif`, `.jpg`) |
+| Été       | `summer.png`                              |
+| Automne   | `autumn.png`                              |
+| Hiver     | `winter.png`                              |
 
-| Saison    | Nom du fichier                           |
-|-----------|------------------------------------------|
-| Printemps | `spring.webp` (ou `.png`, `.gif`, `.jpg`) |
-| Été       | `summer.webp`                            |
-| Automne   | `autumn.webp`                            |
-| Hiver     | `winter.webp`                            |
-
-Aucune modification de code n'est nécessaire : l'image est détectée automatiquement et remplace la scène dessinée pour cette saison uniquement.
+Pour changer une image, remplace simplement le fichier : aucune modification de code n'est nécessaire.
+Si une saison n'a pas d'image, seul le fond dégradé du thème s'affiche.
 
 Conseils :
-- Format paysage 16:9, idéalement **320×180** (ou un multiple exact : 640×360, 1280×720) pour garder des pixels nets.
-- Garde le personnage et le bureau sur la **droite** de l'image : sur ordinateur, la carte de présentation recouvre la partie gauche.
+- Format paysage 16:9, idéalement un multiple de **320×180** (640×360, 1280×720) pour garder des pixels nets.
+- La carte de présentation recouvre un coin de l'image sur ordinateur ; sa position par saison se règle dans `src/styles/Component.css`.
 - Un `.gif` animé fonctionne aussi.
